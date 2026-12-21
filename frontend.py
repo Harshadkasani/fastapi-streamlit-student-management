@@ -3,7 +3,8 @@ import streamlit as st
 import requests
 
 # FastAPI Base URL
-BASE_URL = "http://127.0.0.1:8000/api"
+# BASE_URL = "http://127.0.0.1:8000/api"
+BASE_URL = "https://fastapi-streamlit-student-management.onrender.com/api"
 
 st.set_page_config(page_title="Student Management", page_icon="🎓")
 
